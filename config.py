@@ -1,6 +1,6 @@
 # The only two things you must fill in:
 EMAIL = "24ds2000064@ds.study.iitm.ac.in"
-AIPIPE_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IjI0ZHMyMDAwMDY0QGRzLnN0dWR5LmlpdG0uYWMuaW4iLCJpYXQiOjE3ODI2Njk0MDIsImlzcyI6Imh0dHBzOi8vYWlwaXBlLm9yZyIsImF1ZCI6ImFpcGlwZS1hcGkiLCJleHAiOjE3ODMyNzQyMDJ9.TzF8ecs52ysISejoT5yiHQ49DKhvaAkRJ-5c4yHG3_c"
+AIPIPE_TOKEN = "yJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IjI0ZHMyMDAwMDY0QGRzLnN0dWR5LmlpdG0uYWMuaW4iLCJpYXQiOjE3ODM4NzIzMTksImlzcyI6Imh0dHBzOi8vYWlwaXBlLm9yZyIsImF1ZCI6ImFpcGlwZS1hcGkiLCJleHAiOjE3ODQ0NzcxMTl9.RAuckNKgycHedvG4GBaQ82axFy5x1BiKyXm2yz3fGf0"
 # Fixed — do not change
 AIPIPE_BASE = "https://aipipe.org/openai/v1"
 TEXT_MODEL = "gpt-4o-mini"
